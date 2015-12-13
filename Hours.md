@@ -1,4 +1,4 @@
-Informal rough estimate of time spent on this project.
+**Informal rough estimate of time spent on this project.**
 
 12/5/2015: 3 hours
 
